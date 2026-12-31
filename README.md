@@ -45,5 +45,4 @@ The code for these is private.
 ## More to look at
 
 - [DevOps for a Go web app](https://github.com/AhsanAli2030/DevOps-implmentation-for-a-go-web-app): Docker and Kubernetes setup for a Go service
-- [Stripe Integration](https://github.com/AhsanAli2030/Stripe-Integration): subscription payments with React and Node.js
 - [Type'nPop](https://github.com/AhsanAli2030/Type-n-Pop): a typing game made with Unity
