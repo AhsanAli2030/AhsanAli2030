@@ -2,9 +2,17 @@
 
 **Software Engineer at CHI Technologies, Islamabad.** I build web and mobile apps end to end: the interface, the API, the database and the deployment. Lately I have been building AI features into real products.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-ahsanali3107-0a66c2)](https://www.linkedin.com/in/ahsanali3107/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-ahsanalidev.vercel.app-14201b)](https://ahsanalidev.vercel.app) [![LinkedIn](https://img.shields.io/badge/LinkedIn-ahsanali3107-0a66c2)](https://www.linkedin.com/in/ahsanali3107/)
 
 ## Featured projects
+
+### [Virtual Agent for Real Estate](https://ahsanalidev.vercel.app/work/virtual-agent)
+
+A virtual estate agent in a 3D house built in Unreal Engine 5. Ask it a question out loud and it answers in speech, from the house's facts and from what you are looking at. My final year project at PIEAS, made with Hanana Asif.
+
+<a href="https://ahsanalidev.vercel.app/work/virtual-agent"><img src="https://raw.githubusercontent.com/AhsanAli2030/CVL-REAL-ESTATE-Latest/HEAD/docs/tour.gif" alt="The virtual tour: its menu, the zones of the housing colony, a walk through a house, and the agent" width="700"></a>
+
+`Unreal Engine 5` `MetaHuman` `Whisper` `Qwen 2.5-VL` `Ollama` `NestJS` `Next.js` · [Case study](https://ahsanalidev.vercel.app/work/virtual-agent) · [Website](https://cvl-real-estate-latest.vercel.app) · [Thesis (PDF)](https://ahsanalidev.vercel.app/papers/virtual-agent-for-real-estate-thesis.pdf) · [Website code](https://github.com/AhsanAli2030/CVL-REAL-ESTATE-Latest)
 
 ### [Ignite: AI app and website builder](https://github.com/AhsanAli2030/Ignite)
 
@@ -27,7 +35,7 @@ A driver's phone becomes the bus GPS, and students follow their bus on a live ma
 | Project | What I did |
 |---|---|
 | **Workplace Central** | Internal platform for managing engineering teams. I built most of its interactive Gantt chart, and the AI assistant that filters the chart and schedules work by text or voice. |
-| **PrevCare** | Led development, working in an agile team. |
+| **PrevHealth** (formerly PrevCare) | Led development, working in an agile team. |
 | **ProActive Wellness** | Developed and maintained platform modules with Angular and NestJS. |
 
 The code for these is private.
@@ -38,9 +46,9 @@ The code for these is private.
 |---|---|
 | Frontend | React, Next.js, Angular, TypeScript, Tailwind CSS |
 | Backend | NestJS, Node.js, Django, Prisma, MySQL |
-| AI | Claude, Gemini, retrieval-augmented generation (RAG) |
-| DevOps | Docker, Kubernetes |
-| Games | Unity, C# |
+| AI | Claude, Gemini, local models with Ollama, retrieval-augmented generation (RAG) |
+| DevOps | Docker, Kubernetes, Terraform, AWS |
+| Games and 3D | Unity, C#, Unreal Engine 5 |
 
 ## More to look at
 
